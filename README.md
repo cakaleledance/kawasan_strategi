@@ -1,0 +1,1 @@
+# kawasan_strategi
